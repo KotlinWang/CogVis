@@ -33,9 +33,9 @@
 
 ## 🔥 News
 
-- **`2026-12-01`**: 🎉 CogVis was accepted to AAAI with review scores 8 / 8 / 6 / 6 / 6.
-- **`2026-08-04`**: 🚀 Updated the released code and added weight download links.
+- **`2026-12-01`**: 🎉 CogVis was accepted to AAAI-27 with review scores 8 / 8 / 6 / 6 / 6.
 - **`2026-08-06`**: 📄 The CogVis paper is now available on [arXiv](https://arxiv.org/abs/2608.06150).
+- **`2026-08-04`**: 🚀 Updated the released code and added weight download links.
 
 ## 👀 Overview
 
