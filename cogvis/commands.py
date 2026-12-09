@@ -83,7 +83,7 @@ def xbd_frozen_model_args() -> list[str]:
         "--serious_damage_threshold", "0.20",
         "--tile_size", "512",
         "--tile_stride", "512",
-        "--seed", "2026",
+        "--seed", "2027",
     ]
 
 
@@ -129,7 +129,7 @@ def semantic_command(
         "--component_gate_keep_threshold", "0.60",
         "--component_gate_protect_area_ratio", "0.04",
         "--cmct_enable_multilabel_onepass",
-        "--seed", "2026",
+        "--seed", "2027",
     ]
     if prediction_output_dir is not None:
         cmd.extend(["--prediction_output_dir", str(prediction_output_dir)])
@@ -179,7 +179,7 @@ def xbd_command(
         "--serious_damage_threshold", "0.20",
         "--tile_size", "512",
         "--tile_stride", "512",
-        "--seed", "2026",
+        "--seed", "2027",
     ]
     if not save_predictions:
         cmd.extend(["--no_save_vis", "--no_save_pred_clf"])

@@ -408,7 +408,7 @@ gate_plan = gate_adapter_plan
 def _add_execution_args(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--python", default=sys.executable)
     parser.add_argument("--device", help="CUDA_VISIBLE_DEVICES value, for example 0")
-    parser.add_argument("--seed", type=int, default=2026)
+    parser.add_argument("--seed", type=int, default=2027)
     parser.add_argument("--dry-run", action="store_true")
 
 

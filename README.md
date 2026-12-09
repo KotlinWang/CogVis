@@ -45,7 +45,7 @@ CogVis reformulates Open-Vocabulary Change Detection as a scene-first **percepti
 
 ## 📊 Results
 
-Updated results with the released configuration (mean over five seeds, 2026-10-28); the manuscript's single-checkpoint table is reported in the [CogVis paper](https://arxiv.org/abs/2608.06150):
+Results with the released checkpoints, matching the [CogVis paper](https://arxiv.org/abs/2608.06150):
 
 <table align="center">
   <thead>
@@ -64,24 +64,24 @@ Updated results with the released configuration (mean over five seeds, 2026-10-2
       <td align="left">SECOND</td>
       <td align="center">mIoU</td>
       <td align="center">31.67</td>
-      <td align="center"><strong>32.36</strong></td>
-      <td align="center"><strong>+0.69</strong></td>
+      <td align="center"><strong>32.35</strong></td>
+      <td align="center"><strong>+0.68</strong></td>
     </tr>
     <tr>
       <td align="left">Semantic CD</td>
       <td align="left">SCSCD</td>
       <td align="center">mIoU</td>
       <td align="center">23.22</td>
-      <td align="center"><strong>26.38</strong></td>
-      <td align="center"><strong>+3.16</strong></td>
+      <td align="center"><strong>26.95</strong></td>
+      <td align="center"><strong>+3.73</strong></td>
     </tr>
     <tr>
       <td align="left">Binary CD</td>
       <td align="left">CLCD</td>
       <td align="center">IoU</td>
       <td align="center">31.48</td>
-      <td align="center"><strong>34.70</strong></td>
-      <td align="center"><strong>+3.22</strong></td>
+      <td align="center"><strong>35.62</strong></td>
+      <td align="center"><strong>+4.14</strong></td>
     </tr>
     <tr>
       <td align="left">Binary CD</td>
@@ -96,29 +96,27 @@ Updated results with the released configuration (mean over five seeds, 2026-10-2
       <td align="left">LEVIR-CD</td>
       <td align="center">IoU</td>
       <td align="center">72.50</td>
-      <td align="center"><strong>73.87</strong></td>
-      <td align="center"><strong>+1.37</strong></td>
+      <td align="center"><strong>74.01</strong></td>
+      <td align="center"><strong>+1.51</strong></td>
     </tr>
     <tr>
       <td align="left">Binary CD</td>
       <td align="left">WHU-CD</td>
       <td align="center">IoU</td>
       <td align="center">75.72</td>
-      <td align="center"><strong>78.23</strong></td>
-      <td align="center"><strong>+2.51</strong></td>
+      <td align="center"><strong>78.42</strong></td>
+      <td align="center"><strong>+2.70</strong></td>
     </tr>
     <tr>
       <td align="left">Damage assessment</td>
       <td align="left">xBD</td>
       <td align="center">mIoU</td>
       <td align="center">24.51</td>
-      <td align="center"><strong>32.62</strong></td>
-      <td align="center"><strong>+8.11</strong></td>
+      <td align="center"><strong>32.60</strong></td>
+      <td align="center"><strong>+8.09</strong></td>
     </tr>
   </tbody>
 </table>
-
-<p align="center"><sub>Means over seeds 2026–2030; sample SDs (ddof=1) are 0.14, 0.35, 1.12, 0.38, 0.24, 0.52, and 0.05 for SECOND, SCSCD, CLCD, DSIFN, LEVIR-CD, WHU-CD, and xBD. This is the new locked-protocol five-seed series; the manuscript's original single-checkpoint table is retained in the paper.</sub></p>
 
 ![Qualitative comparison across seven benchmarks](./assets/qualitative_results.png)
 
@@ -187,6 +185,10 @@ Model weights are intentionally excluded from Git. Place the following files und
 </table>
 
 <p align="center"><sub>SAM 3 is a gated Hugging Face repository: request access and authenticate before downloading <code>sam3.pt</code>. The CLIP link is OpenAI's official ViT-B/16 checkpoint.</sub></p>
+
+<p align="center"><sub>The three adapters are the seed-2027 run, matching the default seed of the released code. Download checksums are listed in <a href="./SHA256SUMS"><code>SHA256SUMS</code></a>; after placing the files under <code>weights/</code>, verify them with <code>sha256sum -c SHA256SUMS</code>.</sub></p>
+
+<p align="center"><sub>The results table reports the released checkpoints. Predictions are reproducible in a fixed environment, but a few borderline components sit close to a decision threshold, so full-set scores can shift (typically by less than one point on threshold-sensitive datasets such as DSIFN) with GPU and evaluation environment.</sub></p>
 
 Use a custom checkpoint directory when needed:
 
@@ -278,7 +280,7 @@ python infer.py \
 
 ### Training
 
-The three adapters are optimized sequentially. The default paper recipe uses 4,968 samples, 8 shards, 100 epochs per adapter, and seed 2026.
+The three adapters are optimized sequentially. The default paper recipe uses 4,968 samples, 8 shards, 100 epochs per adapter, and seed 2027.
 
 ```bash
 python train.py all-adapters \

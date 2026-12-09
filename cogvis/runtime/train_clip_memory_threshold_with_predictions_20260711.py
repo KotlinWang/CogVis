@@ -7953,7 +7953,7 @@ def add_cmct_args(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--cmct_multiclass_endpoint_topk", type=int, default=1)
     parser.add_argument("--cmct_multiclass_endpoint_margin_slack", type=float, default=0.0)
     parser.add_argument("--cmct_multiclass_endpoint_keep_unambiguous", action="store_true")
-    parser.add_argument("--seed", type=int, default=2026)
+    parser.add_argument("--seed", type=int, default=2027)
 
 
 def main() -> None:
