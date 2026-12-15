@@ -159,17 +159,17 @@ Model weights are intentionally excluded from Git. Place the following files und
     <tr>
       <td align="left"><code>change_adapter.pt</code></td>
       <td align="left">Scene Change Perceptron</td>
-      <td align="left"><a href="https://drive.google.com/file/d/15X81-fZJYxe8InOPTpxLZTQ0PbZ5w9M7/view?usp=drive_link">Google Drive</a></td>
+      <td align="left"><a href="https://drive.google.com/file/d/1ksdRofIoi4chaKk0VA7KlANBUcOFkiW7/view?usp=sharing">Google Drive</a></td>
     </tr>
     <tr>
       <td align="left"><code>score_adapter.pt</code></td>
       <td align="left">Semantic Memory Calibrator</td>
-      <td align="left"><a href="https://drive.google.com/file/d/1Yf9s8KbfHAjKuMIcg-XTwdL9x8ALrrdw/view?usp=drive_link">Google Drive</a></td>
+      <td align="left"><a href="https://drive.google.com/file/d/1fuXfYU04AVXaE4eTDBLEOH5znnmaTPw8/view?usp=drive_link">Google Drive</a></td>
     </tr>
     <tr>
       <td align="left"><code>gate_adapter.pt</code></td>
       <td align="left">Adaptive Region Filter</td>
-      <td align="left"><a href="https://drive.google.com/file/d/1P12uZ8t9zei961HzH5Kdnop1zkWyX9cj/view?usp=drive_link">Google Drive</a></td>
+      <td align="left"><a href="https://drive.google.com/file/d/1shW6bDRH4KqUwNJB222dnVTthaqCaECl/view?usp=drive_link">Google Drive</a></td>
     </tr>
     <tr>
       <td align="left"><code>sam3.pt</code></td>
